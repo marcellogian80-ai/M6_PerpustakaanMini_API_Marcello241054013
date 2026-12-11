@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4.ui.theme
+package com.gian.perpustakaanmini_modul5.ui.theme
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -18,8 +18,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.gian.perpustakaanmini_modul4.data.sampleBooks
-import com.gian.perpustakaanmini_modul4.model.Book
+import com.gian.perpustakaanmini_modul5.data.sampleBooks
+import com.gian.perpustakaanmini_modul5.model.Book
 
 @Composable
 fun StateDemoScreen(

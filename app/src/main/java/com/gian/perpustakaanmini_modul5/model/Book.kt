@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4.model
+package com.gian.perpustakaanmini_modul5.model
 
 data class Book(
     val id: String,

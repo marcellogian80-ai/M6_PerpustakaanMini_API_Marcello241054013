@@ -2,14 +2,15 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    id("com.google.devtools.ksp")
 }
 
 android {
-    namespace = "com.gian.perpustakaanmini_modul4" // Pastikan ini sesuai dengan nama package barumu
+    namespace = "com.gian.perpustakaanmini_modul5" // Pastikan ini sesuai dengan nama package barumu
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.gian.perpustakaanmini_modul4"
+        applicationId = "com.gian.perpustakaanmini_modul5"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -48,6 +49,9 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
+    implementation("androidx.room:room-runtime:2.8.5")
+    implementation("androidx.room:room-ktx:2.8.5")
+    ksp("androidx.room:room-compiler:2.8.5")
 
     // HANYA SATU VERSI UNTUK MASING-MASING LIBRARY
     implementation("androidx.navigation:navigation-compose:2.8.5")

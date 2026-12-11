@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4
+package com.gian.perpustakaanmini_modul5
 
 import org.junit.Test
 

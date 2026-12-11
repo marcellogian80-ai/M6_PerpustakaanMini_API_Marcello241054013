@@ -1,6 +1,6 @@
-package com.gian.perpustakaanmini_modul4.data
+package com.gian.perpustakaanmini_modul5.data
 
-import com.gian.perpustakaanmini_modul4.model.Book
+import com.gian.perpustakaanmini_modul5.model.Book
 
 val sampleBooks = listOf(
     Book("B001", "Pemrograman Kotlin", "Dewi Pratama", "Pemrograman", 5),

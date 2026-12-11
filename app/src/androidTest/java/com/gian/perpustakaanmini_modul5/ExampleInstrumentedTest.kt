@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4
+package com.gian.perpustakaanmini_modul5
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

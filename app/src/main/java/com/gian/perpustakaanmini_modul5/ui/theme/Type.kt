@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4.ui.theme
+package com.gian.perpustakaanmini_modul5.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

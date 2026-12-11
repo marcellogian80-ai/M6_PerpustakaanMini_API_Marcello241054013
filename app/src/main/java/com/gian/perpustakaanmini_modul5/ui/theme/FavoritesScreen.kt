@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4.ui.theme
+package com.gian.perpustakaanmini_modul5.ui.theme
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -14,7 +14,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.gian.perpustakaanmini_modul4.model.Book
+import com.gian.perpustakaanmini_modul5.model.Book
 
 @Composable
 fun FavoritesScreen(

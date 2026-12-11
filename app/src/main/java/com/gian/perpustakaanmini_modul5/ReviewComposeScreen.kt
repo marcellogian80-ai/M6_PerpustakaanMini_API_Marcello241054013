@@ -1,4 +1,4 @@
-package com.gian.perpustakaanmini_modul4
+package com.gian.perpustakaanmini_modul5
 
 
 import android.widget.Toast
@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.gian.perpustakaanmini_modul4.ui.theme.PerpustakaanMiniTheme
+import com.gian.perpustakaanmini_modul5.ui.theme.PerpustakaanMiniTheme
 
 @Composable
 fun ReviewComposeScreen(modifier: Modifier = Modifier) {
