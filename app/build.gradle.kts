@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.gian.perpustakaanmini_modul5" // Pastikan ini sesuai dengan nama package barumu
+    namespace = "com.gian.perpustakaanmini_modul6" // Pastikan ini sesuai dengan nama package barumu
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.gian.perpustakaanmini_modul5"
+        applicationId = "com.gian.perpustakaanmini_modul6"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -57,6 +57,11 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.8.5")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+
+    implementation("com.squareup.retrofit2:retrofit:3.0.0")
+    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+    implementation("io.coil-kt.coil3:coil-compose:3.2.0")
+    implementation("io.coil-kt.coil3:coil-network-okhttp:3.2.0")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
